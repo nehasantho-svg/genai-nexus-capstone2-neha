@@ -181,7 +181,7 @@ Evaluation results are generated in the local working directory.
 
 **Project Demonstration – Maximum 5 Minutes**
 
-[Add your demo video link here]
+https://drive.google.com/file/d/18ykEYTDN-ficCgQrRr5VbNGJoQ7Q68hh/view?usp=sharing
 
 The demonstration will cover:
 - Project introduction and architecture.
